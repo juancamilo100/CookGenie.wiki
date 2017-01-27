@@ -1,5 +1,3 @@
-### Welcome to the CookGenie wiki!
-
 ## How to run CookGenie
 * Do npm install in both cookGenie folder and server folder 
 * Now you can run the server  ( note that the port is located at serve/bin/www)
